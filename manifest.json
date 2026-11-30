@@ -5,7 +5,17 @@
   "version": "1.0.1",
   "author": "Shahin",
   "description": "Review app resource usage and stop optional app families before gaming, preserving the desktop.",
-  "kinds": ["bar-widget"],
-  "entryPoints": {"barWidget": "Widget.qml"},
-  "barWidget": {"displayName": "Game Ready", "category": "System", "allowMultiple": false, "defaultSection": "right"}
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Widget.qml"
+  },
+  "barWidget": {
+    "displayName": "Game Ready",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  },
+  "license": "MIT"
 }

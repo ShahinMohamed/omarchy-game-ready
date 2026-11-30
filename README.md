@@ -47,10 +47,10 @@ There are no network requests or automatic cleanup actions.
 ## Installation
 
 ~~~sh
-omarchy plugin add git@github.com:ShahinMohamed/omarchy-game-ready.git --enable
+omarchy plugin add https://github.com/ShahinMohamed/omarchy-game-ready.git --enable
 ~~~
 
-Access to this repository is needed to clone it. For a manual install, copy the plugin folder as described below.
+Game Ready requires Python 3 and Linux pidfd support. The optional Docker view also requires the Docker CLI and access to the Docker daemon.
 
 Copy this directory to `~/.config/omarchy/plugins/shahin.game-ready`, then:
 
@@ -74,3 +74,7 @@ Steam and plugin protection, stale PIDs, Keep selections, exact Stop all
 targets, memory sorting, and plain-text rendering of app names.
 Live termination was tested on an isolated disposable parent/child app scope,
 including the six-second force-close fallback. Existing user apps were not stopped.
+
+## License
+
+[MIT](LICENSE)
