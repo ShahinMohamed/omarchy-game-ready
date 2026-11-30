@@ -1,0 +1,23 @@
+{
+  "title": "Game Ready",
+  "stopAll": "Stop all",
+  "stopping": "Stopping…",
+  "subtitle": "App families and your Docker projects · highest memory first",
+  "summary": "%1 groups selected · %2 estimated memory",
+  "save": "Save your work first. Apps get 6 seconds to exit before remaining processes are force-closed. Keep excludes a group from all stop actions.",
+  "app": "Application / project",
+  "memory": "Memory ↓",
+  "keep": "Keep",
+  "stop": "Stop",
+  "processes": {"one": "%1 process", "other": "%1 processes"},
+  "containers": {"one": "%1 Docker container", "other": "%1 Docker containers"},
+  "empty": "No optional app groups are running.",
+  "loading": "Reading local app usage…",
+  "protected": "Desktop, plugins, audio, networking, system services, Steam and detected games are excluded. CPU: 100% = one core. Refreshes every 2 seconds while open.",
+  "error.docker": "Docker is unavailable. App controls still work.",
+  "error.backend": "Process monitor disconnected. Reconnecting…",
+  "error.request": "The action could not be completed. Refresh by reopening this panel.",
+  "result.stopped": "Stop requests completed. Remaining apps may need a moment to exit.",
+  "result.changed": "Some groups already exited or changed; they were skipped.",
+  "result.failed": "Some groups could not be stopped. Check the remaining list."
+}
